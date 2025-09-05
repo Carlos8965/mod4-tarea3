@@ -1,6 +1,6 @@
 <?php
 // Merge Sort para palabras en PHP
-
+//funcion principal de Merge Sort
 function mergeSort(&$arr) {
     // Ordena alfabéticamente, ignorando mayúsculas y minúsculas
     if(count($arr) <= 1) return;
